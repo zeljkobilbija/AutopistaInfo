@@ -1,0 +1,6 @@
+<en-US>
+First release: exits, service areas, fuel stations and EV chargers on 38 Spanish motorways, sorted by kilometre. Fuel prices, Driving mode with voice announcements, DGT traffic news with notifications. Works offline.
+</en-US>
+<es-ES>
+Primera versión: salidas, áreas de servicio, gasolineras y puntos de recarga en 38 autopistas y autovías de España, ordenados por kilómetro. Precios de carburantes, Modo conducción con avisos de voz, tráfico de la DGT con notificaciones. Funciona sin conexión.
+</es-ES>

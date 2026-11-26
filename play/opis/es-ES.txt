@@ -1,0 +1,48 @@
+NASLOV:
+Autopista Info: autovías
+
+KRATAK OPIS:
+Salidas, áreas de servicio, precios y tráfico DGT en autopistas y autovías.
+
+PUN OPIS:
+⚠️ Aplicación no oficial: Autopista Info es una aplicación independiente. No la publica ningún gobierno, administración de carreteras ni concesionaria de autopistas, y no representa a ningún organismo público.
+
+¿En carretera por España y necesita repostar, un café, un aseo o un lugar para descansar? Autopista Info muestra lo que tiene por delante en las principales autopistas y autovías de España: salida a salida, ordenado por kilómetro, en su sentido de la marcha.
+
+Elija una autovía y su sentido, y verá:
+• todas las salidas y enlaces con su kilómetro
+• áreas de servicio y de descanso de su lado de la calzada
+• gasolineras con el logotipo de la marca, restaurantes y servicios (aseos, duchas, tienda, hotel)
+• precios medios nacionales de los carburantes (gasolina, gasóleo, GLP)
+• puntos de recarga y aparcamientos para camiones
+• teléfono y web cuando están disponibles
+
+MODO CONDUCCIÓN
+Inicie el Modo conducción y la aplicación reconoce la autovía, el kilómetro y su sentido, y muestra las próximas salidas, áreas de servicio y gasolineras. Los avisos de voz indican la autovía, la próxima área de servicio y el tráfico por delante. Al cambiar de autovía, la lista le sigue. Se detiene con un toque o al cerrar la aplicación.
+
+TRÁFICO
+Accidentes, retenciones, cortes, obras y vehículos en la vía de la Dirección General de Tráfico (DGT). Una línea de estado del tráfico junto a la lista muestra dónde están las incidencias. Con las notificaciones activadas, recibe avisos de la vía elegida o por la que circula. Cataluña y el País Vasco tienen sus propios servicios de tráfico y solo están cubiertos en parte.
+
+COBERTURA
+38 vías: A-1, A-2, A-3, A-4, A-5, A-6, A-7, A-8, A-11, A-15, A-23, A-30, A-31, A-44, A-45, A-49, A-52, A-62, A-66, A-67, A-68, A-92, AP-1, AP-2, AP-4, AP-6, AP-7, AP-8, AP-9, AP-15, AP-36, AP-41, AP-51, AP-53, AP-61, AP-66, AP-68 y AP-71.
+
+FUNCIONA SIN CONEXIÓN
+Todos los datos de las vías están en la aplicación, así que la lista funciona sin cobertura. Solo el tráfico y los precios necesitan conexión.
+
+PENSADA PARA CONDUCTORES
+• un toque abre la navegación hasta el lugar
+• comparta un área de servicio o una salida
+• filtros: gasolina, comida, aparcamiento, salidas, recarga
+• sin cuenta ni registro; su ubicación se queda en el teléfono
+• compra única para eliminar los anuncios
+• 18 idiomas
+
+FUENTES DE DATOS
+Datos de las vías © colaboradores de OpenStreetMap (ODbL). Tráfico: DGT – Dirección General de Tráfico (CC BY). Precios de carburantes: Boletín Petrolero de la UE vía fuel-prices.eu (CC BY 4.0).
+
+FUENTES OFICIALES (enlaces)
+• Tráfico: Dirección General de Tráfico (DGT) – https://www.dgt.es – Punto de Acceso Nacional: https://nap.dgt.es
+• Precios de carburantes: Comisión Europea, Boletín Petrolero – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
+• Datos de las vías: OpenStreetMap – https://www.openstreetmap.org/copyright
+
+Aplicación independiente, sin relación con la DGT, el Ministerio de Transportes ni ningún organismo público. Respete siempre la señalización y las normas de tráfico; no use el teléfono mientras conduce.

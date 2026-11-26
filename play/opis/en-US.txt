@@ -1,0 +1,48 @@
+NASLOV:
+Autopista Info: Spain highways
+
+KRATAK OPIS:
+Exits, service areas, fuel prices and DGT traffic news on Spanish motorways.
+
+PUN OPIS:
+⚠️ Unofficial app: Autopista Info is an independent app. It is not published by any government, road authority or motorway operator, and does not represent any government entity.
+
+On the road in Spain and need fuel, a coffee, a restroom or a place to rest? Autopista Info shows what's ahead on every major Spanish autopista and autovía – exit by exit, sorted by kilometre, in your direction of travel.
+
+Pick a motorway and your direction, and you get:
+• every exit and interchange with its kilometre
+• service areas and rest areas on your side of the road
+• fuel stations with brand logos, restaurants and facilities (WC, showers, shop, hotel)
+• average national fuel prices (petrol, diesel, LPG)
+• EV chargers and truck parking spaces
+• phone number and website where available
+
+DRIVING MODE
+Start Driving mode and the app finds the motorway you are on, the kilometre and your direction, and shows the next exits, service areas and fuel stations ahead. Voice announcements tell you the motorway, the next service area and traffic ahead. When you change motorway, the list follows you. Stop it with one tap or by closing the app.
+
+TRAFFIC NEWS
+Accidents, queues, closures, roadworks and vehicles on the road from the Spanish Directorate-General for Traffic (DGT). A traffic status line next to the list shows where the incidents are. With notifications on, you get alerts for the motorway you selected or the one you are driving on. Catalonia and the Basque Country have their own traffic services and are only partly covered.
+
+COVERAGE
+38 motorways: A-1, A-2, A-3, A-4, A-5, A-6, A-7, A-8, A-11, A-15, A-23, A-30, A-31, A-44, A-45, A-49, A-52, A-62, A-66, A-67, A-68, A-92, AP-1, AP-2, AP-4, AP-6, AP-7, AP-8, AP-9, AP-15, AP-36, AP-41, AP-51, AP-53, AP-61, AP-66, AP-68 and AP-71.
+
+WORKS OFFLINE
+All motorway data is built into the app, so the list works without signal. Only traffic news and fuel prices need a connection.
+
+MADE FOR DRIVERS
+• one tap opens navigation to the place
+• share any service area or exit
+• filters: fuel, food, parking, exits, EV charging
+• no account, no sign-up; your location stays on your phone
+• one-time purchase to remove ads
+• 18 languages
+
+DATA SOURCES
+Motorway data © OpenStreetMap contributors (ODbL). Traffic news: DGT – Dirección General de Tráfico (CC BY). Fuel prices: EU Weekly Oil Bulletin via fuel-prices.eu (CC BY 4.0).
+
+OFFICIAL SOURCES (links)
+• Traffic: Dirección General de Tráfico (DGT) – https://www.dgt.es – National Access Point: https://nap.dgt.es
+• Fuel prices: European Commission, Weekly Oil Bulletin – https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
+• Motorway data: OpenStreetMap – https://www.openstreetmap.org/copyright
+
+Independent app, not affiliated with the DGT, the Spanish Ministry of Transport or any government agency. Always follow road signs and traffic rules; do not use your phone while driving.
