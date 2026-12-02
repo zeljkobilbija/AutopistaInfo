@@ -1,0 +1,6 @@
+<en-US>
+Driving mode now shows the distance to the next exit, service area or fuel station next to “You are here”, counting down as you drive. Minor improvements.
+</en-US>
+<es-ES>
+En el modo conducción, junto a «Estás aquí» ahora aparece la distancia a la próxima salida, área de servicio o gasolinera, que disminuye mientras conduces. Pequeñas mejoras.
+</es-ES>
