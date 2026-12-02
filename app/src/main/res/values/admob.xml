@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Pravi AdMob ID-jevi (aplikacija „Autopista Info“ ~2494198056, napravljena 26.11.2026 kao nepovezana).
+    <!-- 02.12.2026 prebačeno na AdMob aplikaciju povezanu sa Play-om ~4817374998 (stara nepovezana ~2494198056 ostaje, sakriti posle produkcije).
+          Pravi AdMob ID-jevi (aplikacija „Autopista Info“ ~4817374998, napravljena 26.11.2026 kao nepovezana).
          Debug verzija koristi Google-ove probne ID-jeve iz src/debug/res/values/admob.xml. -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-7920431183682527~2494198056</string>
-    <string name="admob_banner_id" translatable="false">ca-app-pub-7920431183682527/6312868619</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-7920431183682527~4817374998</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-7920431183682527/9831088014</string>
     <!-- interstitial pri otvaranju autoputa (od trećeg svako treće, najviše 1 u 3 min, nikad u Vožnji) -->
-    <string name="admob_interstitial_id" translatable="false">ca-app-pub-7920431183682527/2845551840</string>
+    <string name="admob_interstitial_id" translatable="false">ca-app-pub-7920431183682527/3860364001</string>
 </resources>
